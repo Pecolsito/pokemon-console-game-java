@@ -1,0 +1,6 @@
+target/
+*.class
+.idea/
+*.iml
+.vscode/
+datos_juego.txt
